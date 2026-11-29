@@ -9,3 +9,4 @@ A web application built with **Python**, **Streamlit**, and the **Google Gemini 
 
 ## 🛠️ Tech Stack
 - Python, Streamlit, Google GenAI SDK (`google-genai`), `pypdf`, `python-dotenv`
+- Live App : ai-resume-analyzer-c43ot8lvdsy6d3m4rcnm3v.streamlit.app
